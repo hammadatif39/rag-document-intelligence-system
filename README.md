@@ -26,7 +26,7 @@ This project implements a Retrieval-Augmented Generation (RAG) assistant that lo
 ## Deliverables Included
 * `rag_document_assistant.ipynb` — Complete working RAG notebook
 * `AI_Concepts.md` — Written explanations of the 5 modern AI concepts
-* `image.png` — Screenshots demonstrating the assistant answering questions
+* `![RAG Output](image.png)` — Screenshots demonstrating the assistant answering questions
 
 ## Author
 * **Muhammad Hammad Atif**
